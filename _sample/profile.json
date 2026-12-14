@@ -1,0 +1,27 @@
+{
+    "name": "高木 義晴",
+    "nameKana": "たかぎ よしはる",
+    "nameRomaji": "Yoshiharu Takagi",
+    "photo": "profile.jpg",
+    "jobs": [],
+    "comment":"",
+    "githubUrl": "https://github.com/TakagiYoshiharu",
+    "hobby": { "text": "ゲーム", "photo": "hobby.jpg" },
+    "talent": { "text": "ゲーム", "photo": "talent.jpg" },
+    "qa": [
+     { "question": "好きなゲームは？", "answer": "雀魂", "photo": "" }
+    ],
+    "works": [
+        {
+        "title": "EXGEAR",
+        "genre": "3Dアクション",
+        "thumbnail": "",
+        "platforms": ["Unreal Engine 5.6"],
+        "teamSize": 3,
+        "role": "エネミー、BOSS、UI、サウンド",
+        "period": "3か月半",
+        "pageUrl": "https://takagiyoshiharu.github.io/EXGEAR-Portfolio2/"
+        }
+    ],
+  "hidden": false
+}

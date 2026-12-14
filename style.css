@@ -14,7 +14,7 @@ h1 {
 }
 
 h2 {
-    color: #ffd700;
+    color: #00ffff;
     margin-top: 40px;
     border-left: 5px solid #00c8ff;
     padding-left: 12px;
@@ -25,5 +25,25 @@ a {
 }
 
 a:hover {
-    color: #ffd700;
+    color: #00d9ff;
+}
+
+/* 目次 */
+ul {
+    background-color: #1c2b38;
+    border: 1px solid #00c8ff;
+    border-radius: 10px;
+    padding: 20px 40px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+ul a {
+    text-decoration: none;
+}
+
+ul a:hover {
+    text-decoration: underline;
 }
