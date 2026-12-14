@@ -1,13 +1,29 @@
+body {
+    background-color: #101820;
+    color: #ffffff;
+    font-family: "Yu Gothic", sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+}
 
 h1 {
-    font-size: 36px;
+    color: #00c8ff;
+    border-bottom: 3px solid #00c8ff;
+    padding-bottom: 10px;
 }
 
 h2 {
-    font-size: 28px;
+    color: #ffd700;
+    margin-top: 40px;
+    border-left: 5px solid #00c8ff;
+    padding-left: 12px;
 }
 
-h3 {
-    font-size: 22px;
+a {
+    color: #00c8ff;
 }
 
+a:hover {
+    color: #ffd700;
+}
